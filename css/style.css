@@ -1,36 +1,87 @@
+/* Header Style */
+.header-wrapper {
+  background: rgba(0, 0, 0, 0.8);
+  font-weight: 200;
+  font-size: 0.75em;
+}
+
+.logo-link {
+  width: 18px;
+  display: block;
+}
+
+.search-link,
+.cart-link {
+  width: 55px;
+  display: block;
+  padding: 0 20px !important;
+}
+
+.navbar {
+  padding: 0;
+}
+
+.navbar-light .navbar-nav .nav-link {
+  color: #fff;
+}
+
+.navbar-brand {
+  padding: 0;
+}
+
+.navbar-nav .nav-link {
+  padding-top: 0;
+  padding-bottom: 0;
+  height: 44px;
+  line-height: 44px;
+}
+
+.navbar-light .navbar-toggler-icon {
+  background-image: url("../images/icons/humberger.png");
+}
+
 /* Main Highlight */
 .main-highlight-wrapper {
   background: #fafafa;
   margin-top: 44px;
   padding: 20px 0;
 }
+
 .links-wrapper ul {
   list-style: none;
 }
+
 .model {
   font-size: 0.85em;
 }
+
 .product-title {
   font-weight: 700;
   font-size: 56px;
 }
+
 .brief-description {
   font-size: 2em;
 }
+
 .links-wrapper {
   padding: 15px 0;
 }
+
 .links-wrapper ul li {
   display: inline-block;
   padding-right: 20px;
 }
+
 .links-wrapper ul li a {
   color: #06c;
   text-decoration: none;
 }
+
 .links-wrapper ul li a:hover {
   color: #000;
 }
+
 .links-wrapper ul li a:after {
   font-family: "FontAwesome";
   font-weight: 900;
