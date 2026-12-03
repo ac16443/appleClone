@@ -4,7 +4,7 @@ Group 3 assignment for Amele, frey, Belete & Yeabsira  will build Apple website 
 # Requirements
 ## Amele: Responsible to integrate all branches, and the rest 4 section $ footer
 ## Frey: Responsible to build Header
-## Yabira: Responsible to build Section one
+## Yeabsira: Responsible to build Section one
 ## Belete: Responsible to build section two
 
 # You can create repository directly from Github and clone to your local
